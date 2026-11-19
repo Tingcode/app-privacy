@@ -23,51 +23,54 @@
 <div class="wrap">
 
 <h1>Privacy Policy</h1>
-<p class="meta">Trazo · Last updated: 2026-06-06 · <a href="index.html">中文</a></p>
+<p class="meta">Trazo · Last updated: 2026-11-20 · <a href="index.html">中文</a></p>
 
-<p>Thank you for using Trazo (the "App"). We take your privacy seriously. This policy explains how the App handles your data. <strong>In short: all your bookkeeping data is stored on your own device. We have no servers and do not collect, upload, or sell your personal data.</strong></p>
+<p>Thank you for using Trazo (“the App”). This policy explains how the App handles your data. <strong>In short: by default your expense data stays on your own device. Data is sent to a server only when you choose to use a feature that needs it, such as sign-in and shared trips, split reminder links, voice entry or feedback. We show no ads, do not track you and never sell any data.</strong></p>
 
-<h2>1. Data we do NOT collect</h2>
+<h2>1. Data that stays on your device</h2>
 <ul>
-  <li>The App has <strong>no account and no login</strong>; it never asks for your name, email, or phone number.</li>
-  <li>All your <strong>records</strong> (amounts, items, categories, trips, split contacts, locations, photos, etc.) are <strong>stored only in your device's local storage</strong>, never sent to our servers (we have none), and never shared with us or any third party.</li>
-  <li>The App uses <strong>no advertising or behavioral tracking / analytics</strong>, and does not build a user profile.</li>
+  <li>Expenses that are not in a shared trip (amounts, items, categories, trips, split partners, places, etc.) are stored only on your device.</li>
+  <li><strong>Photos</strong> are stored only in the App’s private storage on your device (you may also save them to your photo library). <strong>They are never uploaded</strong>, and shared trips do not sync photos.</li>
+  <li>The App uses no advertising, tracking or analytics tools and builds no profile of you.</li>
 </ul>
 
-<h2>2. Device permissions</h2>
+<h2>2. Data sent only when you use a feature</h2>
 <ul>
-  <li><strong>Location</strong>: used only when you actively "record a location" for an expense, to plot your footprints on the map. Location data stays on your device.</li>
-  <li><strong>Camera / Photos</strong>: used only when you actively attach a photo to an expense or pick a recent photo. Photos are stored in the App's private space on your device (you may also choose to save to your album), and are never uploaded.</li>
+  <li><strong>Sign-in (optional)</strong>: sign-in is needed only for shared trips. You can sign in with Apple or Google. We receive your email address and name (with Apple’s “Hide My Email”, the relay address Apple provides) to identify your account and to show trip members who you are. Account data is stored in Supabase, the cloud database we use (Singapore region).</li>
+  <li><strong>Shared trips</strong>: for a trip you choose to share, the trip details and its expenses (date, amount, currency, category, note, place name and coordinates, payer and split) are synced to Supabase so the members you invite can view and edit them. Only members of that trip can see it.</li>
+  <li><strong>Split reminder links</strong>: when you send a reminder link, what the link needs to show (the nickname and message you enter, each item’s date, amount, currency and category name, and the total) is stored on our server so the recipient can view it in a web page and tap “I’ve paid” without installing the App. No sign-in is needed. Links are kept for up to 180 days and stop working once you cancel them.</li>
+  <li><strong>Voice entry (Premium)</strong>: speech is first turned into text on your device by Apple. That text, together with your category names, trip names, frequent split partner names and home currency, is sent to our server, where an AI model by Anthropic (Claude) turns it into expense entries and returns them. Our server keeps no content after processing; it counts daily usage to prevent abuse.</li>
+  <li><strong>Feedback</strong>: the text you submit, the feedback type, the email you optionally provide, the App version, platform and language are sent to our server and stored in the Notion database we use to organize feedback, only to reply to you and improve the App.</li>
+  <li><strong>Purchases</strong>: payment is handled by Apple and we never receive your payment details. Subscription and lifetime purchase status is verified through RevenueCat, which receives only an anonymous App user ID and the purchase record.</li>
 </ul>
 
-<h2>3. Third-party services</h2>
-<p>To provide maps, place search, and currency conversion, the App makes necessary requests to the following services when you use those features. These requests <strong>do not contain personally identifiable information</strong>:</p>
+<h2>3. Location, maps and exchange rates</h2>
 <ul>
-  <li><strong>Map tiles</strong> (OpenFreeMap, map data © OpenStreetMap): to display the map, it sends the coordinates of the map area you are currently viewing to load tiles.</li>
-  <li><strong>Place search &amp; reverse geocoding</strong>: on iOS it primarily uses Apple Maps (MapKit); when unavailable, it falls back to OpenStreetMap Nominatim and Photon (komoot). It sends your search string or query coordinates to obtain place names.</li>
-  <li><strong>Exchange rates</strong> (open.er-api.com): only retrieves reference rates of currencies against the US dollar; <strong>no personal or bookkeeping data is sent</strong>.</li>
+  <li><strong>Location permission</strong>: used only when you choose to record a place for an expense (for example, your current location), to pin that expense on the Footprint map. If a photo contains the location where it was taken, the App reads that location when you attach the photo so it can be pinned on the map.</li>
+  <li><strong>Place search and reverse geocoding</strong>: when you search for or record a place, the search text or coordinates are sent to our server, which looks up the place name with OpenStreetMap (Nominatim, Photon) and returns it. The server only caches lookup results for speed and does not link lookups to your identity.</li>
+  <li><strong>Map tiles</strong> (OpenFreeMap, map data © OpenStreetMap): the area you are viewing is loaded to display the map.</li>
+  <li><strong>Exchange rates</strong> (open.er-api.com): only reference currency rates are fetched; none of your personal or expense data is sent.</li>
 </ul>
-<p class="note">These third parties each have their own privacy policies, which apply when data reaches their servers. We send only the minimum data needed for display.</p>
+<p class="note">These third-party services (Apple, Google, Supabase, Anthropic, RevenueCat, Notion, OpenStreetMap, OpenFreeMap, open.er-api.com) each have their own privacy policies. We send only the minimum data each feature needs.</p>
 
-<h2>4. Location &amp; Maps</h2>
-<p>When you choose to tag a place for an expense or use map search, the App sends your current coordinates <strong>in real time</strong> to map service providers (OpenStreetMap's geocoding and map-tile services) to obtain the corresponding place name and map view. This happens <strong>only while you use those features and only for that request</strong>; we <strong>do not store your coordinates, build any location history, or use them for advertising or tracking</strong>. Your expense records, amounts, and photos always stay on your device. If you do not use location or maps, the App sends no location data at all.</p>
+<h2>4. Data sharing</h2>
+<p>We do not sell or rent your data or use it for advertising. Apart from the service providers listed above that are needed to run these features, and the people you choose to share with (members of a shared trip, recipients of a reminder link, and anyone you send a memory card or CSV file to through the system share sheet), we share it with no one.</p>
 
-<h2>5. Data sharing</h2>
-<p>When you actively use features such as "Export CSV" or "Share Postcard / Payment Card", the content is handed via the iOS system share sheet to an app or recipient <strong>you choose</strong>. We never handle or store this content.</p>
-
-<h2>6. Data retention &amp; deletion</h2>
+<h2>5. Retention and deletion</h2>
 <ul>
-  <li>You can delete any record, trip, or photo within the App at any time.</li>
-  <li><strong>Removing (deleting) the App deletes all data stored on your device.</strong> Since data exists only on your device, we cannot (and do not) keep any backup.</li>
+  <li>You can delete any expense, trip or photo in the App at any time. Deleting the App removes all data stored on your device.</li>
+  <li>Expenses deleted in a shared trip are removed from the cloud. After you delete or leave a shared trip, you are no longer a member of it.</li>
+  <li>Reminder links can be cancelled in the App and expire automatically after at most 180 days.</li>
+  <li>To delete your account and all cloud data linked to it, email us at the address below. We will complete the deletion and reply within 30 days.</li>
 </ul>
 
-<h2>7. Children's privacy</h2>
-<p>The App is not directed at children and does not collect any personal data.</p>
+<h2>6. Children’s privacy</h2>
+<p>The App is not directed at children, and we do not knowingly collect personal data from children.</p>
 
-<h2>8. Changes to this policy</h2>
-<p>If there are material changes, we will update the "Last updated" date on this page.</p>
+<h2>7. Changes to this policy</h2>
+<p>If this policy changes materially, we will update the “Last updated” date on this page and, where appropriate, let you know in the App.</p>
 
-<h2>9. Contact us</h2>
+<h2>8. Contact us</h2>
 <p>For any questions about this Privacy Policy, contact: <a href="mailto:gooseat360@gmail.com">gooseat360@gmail.com</a></p>
 
 </div>
