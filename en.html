@@ -23,7 +23,7 @@
 <div class="wrap">
 
 <h1>Privacy Policy</h1>
-<p class="meta">Trazo · Last updated: 2026-11-20 · <a href="index.html">中文</a></p>
+<p class="meta">Trazo · Last updated: 2026-12-03 · <a href="index.html">中文</a></p>
 
 <p>Thank you for using Trazo (“the App”). This policy explains how the App handles your data. <strong>In short: by default your expense data stays on your own device. Data is sent to a server only when you choose to use a feature that needs it, such as sign-in and shared trips, split reminder links, voice entry or feedback. We show no ads, do not track you and never sell any data.</strong></p>
 
@@ -31,16 +31,19 @@
 <ul>
   <li>Expenses that are not in a shared trip (amounts, items, categories, trips, split partners, places, etc.) are stored only on your device.</li>
   <li><strong>Photos</strong> are stored only in the App’s private storage on your device (you may also save them to your photo library). <strong>They are never uploaded</strong>, and shared trips do not sync photos.</li>
-  <li>The App uses no advertising, tracking or analytics tools and builds no profile of you.</li>
+  <li>The App uses no advertising, tracking or usage analytics tools and builds no profile of you. Only when the App runs into an error does it send an error report (see section 2).</li>
 </ul>
 
 <h2>2. Data sent only when you use a feature</h2>
 <ul>
-  <li><strong>Sign-in (optional)</strong>: sign-in is needed only for shared trips. You can sign in with Apple or Google. We receive your email address and name (with Apple’s “Hide My Email”, the relay address Apple provides) to identify your account and to show trip members who you are. Account data is stored in Supabase, the cloud database we use (Singapore region).</li>
+  <li><strong>Sign-in (optional)</strong>: sign-in is needed only for shared ledgers and friends. You can sign in with Apple or Google. We receive your email address and name (with Apple’s “Hide My Email”, the relay address Apple provides) to identify your account and to show trip members who you are. Account data is stored in Supabase, the cloud database we use (Singapore region).</li>
   <li><strong>Shared trips</strong>: for a trip you choose to share, the trip details and its expenses (date, amount, currency, category, note, place name and coordinates, payer and split) are synced to Supabase so the members you invite can view and edit them. Only members of that trip can see it.</li>
   <li><strong>Split reminder links</strong>: when you send a reminder link, what the link needs to show (the nickname and message you enter, each item’s date, amount, currency and category name, and the total) is stored on our server so the recipient can view it in a web page and tap “I’ve paid” without installing the App. No sign-in is needed. Links are kept for up to 180 days and stop working once you cancel them.</li>
   <li><strong>Voice entry (Premium)</strong>: speech is first turned into text on your device by Apple. That text, together with your category names, trip names, frequent split partner names and home currency, is sent to our server, where an AI model by Anthropic (Claude) turns it into expense entries and returns them. Our server keeps no content after processing; it counts daily usage to prevent abuse.</li>
   <li><strong>Feedback</strong>: the text you submit, the feedback type, the email you optionally provide, the App version, platform and language are sent to our server and stored in the Notion database we use to organize feedback, only to reply to you and improve the App.</li>
+  <li><strong>Friends and linked debts</strong>: once you and a friend add each other, they can see your name and profile picture. When you split with a friend, that debt (item name, icon, amount, currency, date, amount paid back and whether it is settled) is synced to Supabase and visible only to you and that friend. When either of you settles up, both sides update.</li>
+  <li><strong>Push notifications</strong>: if you turn on friend notifications, this device’s push token is stored in Supabase so we can notify you through Apple’s (or Google’s) push service when a friend adds or settles a debt. Turning notifications off or signing out deletes the token.</li>
+  <li><strong>Error reports</strong>: when the App runs into an error or crashes, the error message, where in the code it happened, your device model, and the system and App versions are sent to Sentry, used only to find and fix the problem. Reports do not include your account, email, IP address or expense data.</li>
   <li><strong>Purchases</strong>: payment is handled by Apple and we never receive your payment details. Subscription and lifetime purchase status is verified through RevenueCat, which receives only an anonymous App user ID and the purchase record.</li>
 </ul>
 
@@ -51,7 +54,7 @@
   <li><strong>Map tiles</strong> (OpenFreeMap, map data © OpenStreetMap): the area you are viewing is loaded to display the map.</li>
   <li><strong>Exchange rates</strong> (open.er-api.com): only reference currency rates are fetched; none of your personal or expense data is sent.</li>
 </ul>
-<p class="note">These third-party services (Apple, Google, Supabase, Anthropic, RevenueCat, Notion, OpenStreetMap, OpenFreeMap, open.er-api.com) each have their own privacy policies. We send only the minimum data each feature needs.</p>
+<p class="note">These third-party services (Apple, Google, Supabase, Anthropic, RevenueCat, Notion, Sentry, OpenStreetMap, OpenFreeMap, open.er-api.com) each have their own privacy policies. We send only the minimum data each feature needs.</p>
 
 <h2>4. Data sharing</h2>
 <p>We do not sell or rent your data or use it for advertising. Apart from the service providers listed above that are needed to run these features, and the people you choose to share with (members of a shared trip, recipients of a reminder link, and anyone you send a memory card or CSV file to through the system share sheet), we share it with no one.</p>
@@ -61,7 +64,7 @@
   <li>You can delete any expense, trip or photo in the App at any time. Deleting the App removes all data stored on your device.</li>
   <li>Expenses deleted in a shared trip are removed from the cloud. After you delete or leave a shared trip, you are no longer a member of it.</li>
   <li>Reminder links can be cancelled in the App and expire automatically after at most 180 days.</li>
-  <li>To delete your account and all cloud data linked to it, email us at the address below. We will complete the deletion and reply within 30 days.</li>
+  <li>You can delete your account in the App under Settings → Account → Delete account. Your account and all cloud data linked to it (shared ledgers you created, expenses you added to shared ledgers, friends, linked debts and push tokens) are permanently deleted right away; data on your device stays until you delete the App. You can also email us at the address below, and we will complete the deletion and reply within 30 days.</li>
 </ul>
 
 <h2>6. Children’s privacy</h2>
